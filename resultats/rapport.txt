@@ -1,0 +1,33 @@
+AVERTISSEMENT : données simulées. Résultats purement techniques, sans valeur clinique.
+Analyse au niveau de l'œil ; séparation et intervalles de confiance regroupés par patient.
+
+RAPPORT - Détection du glaucome débutant par XGBoost (CV 24-2)
+====================================================================
+Patients : 160 ; yeux : 320 (OD : 160, OG : 160)
+Yeux avec glaucome : 107
+Apprentissage : 128 patients / 256 yeux ; test : 32 patients / 64 yeux
+AUC validation croisée groupée : 0.831
+Score de Brier validation croisée : 0.146
+
+MODÈLE PRINCIPAL (jeu de test)
+  AUC : 0.713 ; IC95 bootstrap patient [58.4 % ; 83.2 %]
+  Seuil specificite_95 (0.62) : sensibilité 36.4 % [15.8 % ; 57.9 %], spécificité 92.9 % [84.6 % ; 100.0 %]
+  Seuil specificite_90 (0.53) : sensibilité 45.5 % [26.1 % ; 63.7 %], spécificité 83.3 % [71.1 % ; 93.9 %]
+  Seuil youden (0.39) : sensibilité 63.6 % [43.8 % ; 80.0 %], spécificité 61.9 % [48.8 % ; 76.3 %]
+
+COMPARATEURS (jeu de test)
+  Logistique MD+PSD : AUC 0.882 ; IC95 bootstrap patient [78.1 % ; 97.3 %]
+  Random forest : AUC 0.824 ; IC95 bootstrap patient [71.1 % ; 91.9 %]
+  GHT (limite = négatif) : sensibilité 22.7 %, spécificité 100.0 % (IC95 bootstrap patient disponibles dans resultats.json)
+  GHT (limite = positif) : sensibilité 54.5 %, spécificité 88.1 % (IC95 bootstrap patient disponibles dans resultats.json)
+  lecteur_1 : sensibilité 68.2 %, spécificité 92.9 % (IC95 bootstrap patient disponibles dans resultats.json)
+  lecteur_2 : sensibilité 54.5 %, spécificité 88.1 % (IC95 bootstrap patient disponibles dans resultats.json)
+  lecteur_3 : sensibilité 81.8 %, spécificité 95.2 % (IC95 bootstrap patient disponibles dans resultats.json)
+  Accord entre lecteurs (kappa de Fleiss, descriptif) : 0.44
+
+MODÈLE SECONDAIRE EXPLORATOIRE (52 points + age, sexe_f, atcd_familial, pachymetrie)
+  AUC 0.792 ; IC95 bootstrap patient [67.5 % ; 89.1 %]
+
+Les p-values DeLong/McNemar classiques ne sont pas calculées : elles supposent
+des observations indépendantes et ne sont pas adaptées ici aux deux yeux d'un patient.
+Figures : courbes_roc.png, calibration.png, importance_points.png

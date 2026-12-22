@@ -1,0 +1,15 @@
+date,patient_id,oeil,niveau_risque,indice_ia_pct,deviation_moyenne_dB
+2026-11-23 14:44,P0032,OD,Risque FAIBLE — Champ visuel rassurant,35.4,-0.52
+2026-11-23 14:44,P0032,OG,Risque FAIBLE — Champ visuel rassurant,7.6,-0.21
+2026-11-23 14:50,P0154,OD,Risque FAIBLE — Champ visuel rassurant,19.1,-0.31
+2026-11-23 14:50,P0154,OG,Risque FAIBLE — Champ visuel rassurant,15.5,-0.23
+2026-12-14 18:21,P0089,OD,Risque FAIBLE — Champ visuel rassurant,27.4,-0.4
+2026-12-14 18:21,P0089,OG,Risque FAIBLE — Champ visuel rassurant,2.3,-0.08
+2026-12-22 18:11,000001,OD,Risque FAIBLE — Champ visuel rassurant,0.8,0.25
+2026-12-22 18:12,000001,OD,Risque FAIBLE — Champ visuel rassurant,0.8,0.25
+2026-12-22 19:05,000001,OD,Risque FAIBLE — Champ visuel rassurant,0.8,0.25
+2026-12-22 19:05,000001,OG,Risque ÉLEVÉ d'atteinte glaucomateuse,94.5,-1.75
+2026-12-22 19:28,000001,OD,Risque FAIBLE — Champ visuel rassurant,0.8,0.25
+2026-12-22 19:28,000001,OG,Risque ÉLEVÉ d'atteinte glaucomateuse,94.5,-1.75
+2026-12-22 19:36,000001,OD,Risque FAIBLE — Champ visuel rassurant,0.8,0.25
+2026-12-22 19:36,000001,OG,Risque ÉLEVÉ d'atteinte glaucomateuse,94.5,-1.75
